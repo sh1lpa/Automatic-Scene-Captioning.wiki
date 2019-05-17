@@ -4,12 +4,10 @@
               **image processing + text processing **
 
 * Image based model :
-
                Using CNN 
                extracts the features and nuance out of image
 
-* Language based model :
-
+* Language based model : 
                Using RNN
                translates the features and objects to natural sentence
 
