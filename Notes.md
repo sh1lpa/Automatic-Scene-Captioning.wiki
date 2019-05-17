@@ -1,7 +1,7 @@
 **Automatically generating this textual description from an artificial system is the task of image captioning.**
 
 ### Methodology :
-              # image processing + text processing 
+              **image processing + text processing **
 
 * Image based model :
                * Using CNN 
